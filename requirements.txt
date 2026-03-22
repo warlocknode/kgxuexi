@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic
+python-multipart
+python-jose
+passlib
+# pip install -r requirements.txt
+# 依赖说明：
+# fastapi: Web 框架。
+# uvicorn: 服务器，用于运行代码。
+# sqlalchemy: ORM 数据库操作库。
+# pydantic: 数据校验。
+# python-multipart: 用于处理文件上传和表单数据（登录接口需要）。
+# python-jose: 用于生成和解析 JWT Token（登录认证需要）。
